@@ -1,0 +1,9 @@
+{
+  "app_id": "",
+  "app_secret": "",
+  "cdp_host": "127.0.0.1",
+  "cdp_port": 7800,
+  "poll_ms": 1500,
+  "max_wait_s": 300,
+  "max_text_len": 50000
+}
